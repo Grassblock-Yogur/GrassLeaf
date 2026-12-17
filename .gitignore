@@ -32,3 +32,7 @@ paper-server
 # AI tools
 .codegraph
 .pi
+
+# ffi-lab (Rust + Java 练手)
+ffi-lab/rust/*/target/
+ffi-lab/java/out/
