@@ -33,6 +33,17 @@ paper-server
 .codegraph
 .pi
 
+# Secrets and local environment (never commit)
+.env
+.env.*
+*.local
+secrets.*
+credentials.*
+*.pem
+*.key
+*.p12
+*.pfx
+
 # ffi-lab (Rust + Java 练手)
 ffi-lab/rust/*/target/
 ffi-lab/java/out/
